@@ -1,0 +1,352 @@
+[
+  {
+    "id": "ep16-brucelee-tyson-3d",
+    "tab": "EP16 3D · 이소룡 vs 타이슨",
+    "status": "최신 3D 검수",
+    "duration": "3:51",
+    "views": "조회수 12만회 • 1일 전",
+    "titles": [
+      {
+        "id": "quote",
+        "label": "추천 · 사망유희 탑 검증",
+        "text": "이소룡 vs 전성기 타이슨, 탑을 오르며 조건 하나씩 바꿔 1,000판씩 붙여봤다"
+      },
+      {
+        "id": "hp",
+        "label": "체력 100 vs 0.2 훅",
+        "text": "체력 100 대 0.2, 이소룡이 타이슨한테 지는 게 가능할까? (1,000판 시뮬)"
+      },
+      {
+        "id": "count",
+        "label": "몇 번 이길까 (숫자 질문)",
+        "text": "이소룡 vs 전성기 타이슨, 1,000번 붙이면 이소룡은 몇 번 이길까?"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "1",
+        "short": "확정1 · 쌍절곤 들면? (3D 두껍게·크게)",
+        "desc": "실제 3D 대결 · 황룡 도장 + 대형 쌍절곤 · 너덜트 초거대 볼드 강화",
+        "img": "assets/ep16-brucelee-tyson-3d/1.jpg",
+        "defaultPick": true,
+        "note": "최종 확정",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 83.0,
+          "mob168": 51.5,
+          "badge_w": 0.31
+        }
+      },
+      {
+        "id": "2",
+        "short": "확정2 · 64kg | 99kg (정면 · VS 제거)",
+        "desc": "정면 얼굴 즉시 인식 · 2층 백학 도장 · EP14 1위 패턴 체급 대비",
+        "img": "assets/ep16-brucelee-tyson-3d/2.jpg",
+        "defaultPick": true,
+        "note": "최종 확정",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": false,
+          "contrast": 66.0,
+          "mob168": 42.4,
+          "badge_w": 2.9
+        }
+      },
+      {
+        "id": "3",
+        "short": "확정3 · 이게 되네? (3D 장봉 · 크게)",
+        "desc": "실제 3D 0:00 장봉 접촉 · 100/0.2 체력바 · 중의적 무스포 다크호스 크게",
+        "img": "assets/ep16-brucelee-tyson-3d/3.jpg",
+        "defaultPick": true,
+        "note": "최종 확정",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.98,
+          "ctr_pass": false,
+          "contrast": 69.7,
+          "mob168": 38.5,
+          "badge_w": 9.87
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep13-bat-vs-dagger",
+    "tab": "EP13 · 배트 vs 단검",
+    "status": "예약 (12/25)",
+    "duration": "4:35",
+    "views": "조회수 4.8만회 • 1일 전",
+    "titles": [
+      {
+        "id": "broad",
+        "label": "보편 질문 제목",
+        "text": "야구배트 vs 단검, 일반인이 진짜 붙으면? (1,000판 물리 시뮬)"
+      },
+      {
+        "id": "sched",
+        "label": "현재 예약 제목",
+        "text": "야구배트 vs 단검, 골목·개활지까지 1,000판씩 붙여봤다"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A1",
+        "short": "1안 · 배트 VS 단검 (표정반전)",
+        "desc": "쫄은 배트 vs 독기 단검 · 종이봉투 얼굴 클로즈업",
+        "img": "assets/ep13-bat-vs-dagger/a1.jpg",
+        "defaultPick": true,
+        "note": "",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 74.1,
+          "mob168": 45.3,
+          "badge_w": 0.0
+        }
+      },
+      {
+        "id": "A2",
+        "short": "2안 · 누가 이길까? (84cm/15cm)",
+        "desc": "순수 무기 5.6배 실제 비례 · 시뮬 실측 일치 · 노란 ?",
+        "img": "assets/ep13-bat-vs-dagger/a2.jpg",
+        "defaultPick": true,
+        "note": "팩트 84/15 일치",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 88.6,
+          "mob168": 47.2,
+          "badge_w": 0.0
+        }
+      },
+      {
+        "id": "A3",
+        "short": "3안 · 뭐 고를래?",
+        "desc": "2인칭 무기 선택 아바타 · 2단어 초미니멀",
+        "img": "assets/ep13-bat-vs-dagger/a3.jpg",
+        "defaultPick": true,
+        "note": "",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 69.7,
+          "mob168": 37.9,
+          "badge_w": 0.0
+        }
+      },
+      {
+        "id": "A4",
+        "short": "4안 · 야구배트 | 단검 (#02)",
+        "desc": "순수 무기 사선 스플릿 (종이봉투 0명)",
+        "img": "assets/ep13-bat-vs-dagger/a4.jpg",
+        "defaultPick": false,
+        "note": "",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 76.7,
+          "mob168": 38.4,
+          "badge_w": 0.0
+        }
+      },
+      {
+        "id": "A5",
+        "short": "5안 · 85cm | 18cm (무기 충돌)",
+        "desc": "순수 무기 충돌 + 거대 수치 (채택 시 84/15 교체 필요)",
+        "img": "assets/ep13-bat-vs-dagger/a5.jpg",
+        "defaultPick": false,
+        "note": "채택 시 84/15 수정 필요",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 82.1,
+          "mob168": 43.5,
+          "badge_w": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep16-brucelee-tyson",
+    "tab": "EP16 · 이소룡 vs 타이슨",
+    "status": "출격 대기",
+    "duration": "4:14",
+    "views": "조회수 12만회 • 1일 전",
+    "titles": [
+      {
+        "id": "quote",
+        "label": "추천 · 타이슨 본인 발언 검증",
+        "text": "타이슨 \"이소룡이 날 이기는 건 있어선 안 될 일\", 진짜일까? (1,000판 시뮬)"
+      },
+      {
+        "id": "count",
+        "label": "몇 번 이길까 (숫자 질문)",
+        "text": "이소룡 vs 전성기 타이슨, 1,000번 붙이면 이소룡은 몇 번 이길까?"
+      },
+      {
+        "id": "need",
+        "label": "뭐가 필요할까 (조건 질문)",
+        "text": "이소룡이 전성기 타이슨을 이기려면 뭐가 필요할까? (1,000판 시뮬)"
+      },
+      {
+        "id": "main",
+        "label": "기존 대표 제목",
+        "text": "이소룡 vs 전성기 타이슨, 쌍절곤·봉까지 1,000판씩 붙여봤다"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "B1",
+        "short": "1안 · 쌍절곤 들면? (밝은 배경)",
+        "desc": "감독 선택안 구도 · 밝은 배경 · 타이슨 얼굴 원화 확대(정면 응시)",
+        "img": "assets/ep16-brucelee-tyson/b1.jpg",
+        "defaultPick": true,
+        "note": "",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 70.2,
+          "mob168": 54.7,
+          "badge_w": 0.0
+        }
+      },
+      {
+        "id": "B2",
+        "short": "2안 · 막을 수 있어?",
+        "desc": "쌍절곤이 타이슨 피커부 가드를 정면으로 침 · 타이슨이 막는 쪽 (본편 0초 장면)",
+        "img": "assets/ep16-brucelee-tyson/b2.jpg",
+        "defaultPick": true,
+        "note": "",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 66.5,
+          "mob168": 48.7,
+          "badge_w": 0.0
+        }
+      },
+      {
+        "id": "B3",
+        "short": "3안 · 1번이라도 이길까?",
+        "desc": "이를 악문 이소룡이 앞 · 뒤에서 비웃는 타이슨 · 답이 숫자라 바로 못 맞힘",
+        "img": "assets/ep16-brucelee-tyson/b3.jpg",
+        "defaultPick": true,
+        "note": "제목 '몇 번 이길까'와 함께 쓰지 않기",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 70.7,
+          "mob168": 56.5,
+          "badge_w": 0.0
+        }
+      },
+      {
+        "id": "B4",
+        "short": "직전 · 쌍절곤 들면? (포효 얼굴)",
+        "desc": "직전 배포안 · 타이슨이 덜 닮은 포효 얼굴 · 비교용",
+        "img": "assets/ep16-brucelee-tyson/b4.jpg",
+        "defaultPick": false,
+        "note": "이전",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 70.0,
+          "mob168": 54.4,
+          "badge_w": 0.0
+        }
+      },
+      {
+        "id": "B5",
+        "short": "기존 · 이소룡 | 타이슨",
+        "desc": "최초 시안 (얼굴 대칭 스플릿 · 무기 없음)",
+        "img": "assets/ep16-brucelee-tyson/b5.jpg",
+        "defaultPick": false,
+        "note": "기존",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 74.6,
+          "mob168": 44.1,
+          "badge_w": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "ep14-polarbear-knights",
+    "tab": "EP14 · 북극곰 vs 중세 기사",
+    "status": "공개 A/B 중",
+    "duration": "4:20",
+    "views": "조회수 5.3천회 • 5시간 전",
+    "titles": [
+      {
+        "id": "main",
+        "label": "공개 제목",
+        "text": "500kg 북극곰 vs 중세 기사 3명, 검·방패·창까지 1,000판씩 붙여봤다"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "C1",
+        "short": "1안 · 북극곰 | 중세 기사 (30.5%)",
+        "desc": "현재 라이브 A/B 3위 (30.5%)",
+        "img": "assets/ep14-polarbear-knights/c1.jpg",
+        "defaultPick": false,
+        "note": "라이브 30.5%",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 82.8,
+          "mob168": 63.4,
+          "badge_w": 0.57
+        }
+      },
+      {
+        "id": "C2",
+        "short": "2안 · 500kg | 기사 3명 (35.2% 1위)",
+        "desc": "현재 라이브 A/B 1위 (35.2% · 숫자 대비)",
+        "img": "assets/ep14-polarbear-knights/c2.jpg",
+        "defaultPick": true,
+        "note": "라이브 1위 35.2%",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 85.6,
+          "mob168": 53.7,
+          "badge_w": 0.33
+        }
+      },
+      {
+        "id": "C3",
+        "short": "3안 · 버틸까? (34.2% 2위)",
+        "desc": "현재 라이브 A/B 2위 (34.2% · 질문 훅)",
+        "img": "assets/ep14-polarbear-knights/c3.jpg",
+        "defaultPick": true,
+        "note": "라이브 2위 34.2%",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 78.2,
+          "mob168": 49.1,
+          "badge_w": 0.0
+        }
+      }
+    ]
+  }
+]
