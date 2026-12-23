@@ -1,5 +1,69 @@
 [
   {
+    "id": "ep17-yungganom-ladder",
+    "tab": "EP17 · 윤가놈 동물 사다리",
+    "status": "새 3안 검수",
+    "duration": "3:53",
+    "views": "조회수 1.2만회 • 3시간 전",
+    "titles": [
+      {
+        "id": "main",
+        "label": "확정 제목",
+        "text": "윤가놈이 이긴 동물마다 동료로 만들면, 멧돼지도 이길까? 1,000판씩 붙여봤다"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "1",
+        "short": "1안 · 마티즈만 함",
+        "desc": "본편 첫 장면 그대로 · 노란 마티즈를 들이받는 멧돼지와 겁먹은 윤가놈",
+        "img": "assets/ep17-yungganom-ladder/1.jpg",
+        "defaultPick": true,
+        "note": "대표 썸네일",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 69.7,
+          "mob168": 58.2,
+          "badge_w": 0.0
+        }
+      },
+      {
+        "id": "2",
+        "short": "2안 · 어디까지 이길까?",
+        "desc": "윤가놈 대 상대 다섯 · 영상 전체 질문을 그대로",
+        "img": "assets/ep17-yungganom-ladder/2.jpg",
+        "defaultPick": true,
+        "note": "12-24 새로 제작",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 74.5,
+          "mob168": 69.5,
+          "badge_w": 0.0
+        }
+      },
+      {
+        "id": "3",
+        "short": "3안 · 20kg 곰?!",
+        "desc": "홀쭉해진 마즈를 번쩍 든 윤가놈 · 시청자 댓글 요청 장면",
+        "img": "assets/ep17-yungganom-ladder/3.jpg",
+        "defaultPick": true,
+        "note": "",
+        "audit": {
+          "r15_pass": true,
+          "red_top": 0.0,
+          "ctr_pass": true,
+          "contrast": 83.5,
+          "mob168": 55.8,
+          "badge_w": 0.0
+        }
+      }
+    ]
+  },
+  {
     "id": "ep16-brucelee-tyson-3d",
     "tab": "EP16 3D · 이소룡 vs 타이슨",
     "status": "최신 3D 검수",
